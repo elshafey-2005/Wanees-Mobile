@@ -1,0 +1,7 @@
+- [ ] Update `pubspec.yaml` with required packages (`camera`, `permission_handler`, `google_generative_ai`, `flutter_tts`, `vector_math`)
+- [ ] Implement `AiService` for Gemini vision and text integration
+- [ ] Implement `TtsService` for Arabic and English text-to-speech
+- [ ] Upgrade `MapView` to an interactive 3D map with rotate, zoom, pan, and route rendering
+- [ ] Upgrade `ScanScreen` with real camera preview and permission handling
+- [ ] Implement "Capture the Place, Then Guide Me" flow and UI screen
+- [ ] Polish UI, theme (light/dark mode support), and verify end-to-end functionality
